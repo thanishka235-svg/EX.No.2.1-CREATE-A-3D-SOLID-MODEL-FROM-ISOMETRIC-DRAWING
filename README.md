@@ -12,65 +12,40 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 
 ## PROCEDURE
 
- ### STEP-1:  Start the sketch command
+ ### STEP-1: Step 1: Base Body (Main Camera Box)
+ Create Sketch: Select Create Sketch and choose the Front (XZ) plane.
 
-   Select Sketch > Create Sketch.
+ Draw Rectangle: Choose Center Rectangle, click the origin, and dimension it 100 mm width by 50 mm height. Finish sketch.
+ Extrude: Select Extrude, click the rectangle, type 35 mm for the depth, and press Enter.
 
- ### STEP-2:  Select the Sketch Plane
+ ### STEP-2:   Main Lens (Front Cylinder)Create Sketch: 
+ Select Create Sketch and click on the front surface of the main rectangular block.
+ Draw Circle: Choose Center Circle at the origin, type a diameter of $\phi 50\text{ mm}$, and finish the sketch.
+ Extrude: Select Extrude, click the circle, type 20 mm for the extrusion distance, and press Enter.
 
-   Select the Front (XZ) Plane
+### STEP-3:Central Top Prism/Flash Housing
+Create Sketch: Create a sketch on the top surface of the main block.
+Draw Profile: Draw a trapezoidal/rectangular profile centered on top, with a length of 30 mm across.
+Extrude: Extrude the shape upward by 10 mm. (If adding the 45 degree angle cut sides, use the Chamber or Cut tool accordingly based on the drawing dimensions).
 
-### STEP-3: Create a Rectangle 
+ ### STEP-4: Left Top Small Button/Block
+ Create Sketch: Create a sketch on the top surface of the main block.
+ Position & Draw: Draw a small square located 15 mm from the left edge and 15 mm from the back edge, with dimensions of  15 mm x 15 mm. Finish sketch.
+ Extrude: Extrude this square upward by 5 mm.
 
-   1.	Select Sketch > Rectangle > Center Rectangle.
-   2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-   3.	Click once to begin placing the rectangle.
-   4.	Type the Tab button and enter the values 100 mm and 60mm for the width and height respectively.
-   5.	Click again to place the rectangle.
-   6.	Click Finish Sketch after completing.
+ ### STEP-5:   Right Top Circular Button
+ Create Sketch: Create a sketch on the top surface of the main block.
+ Position & Draw: Draw a circle with a diameter of 20mm, positioned 15 mm from the right edge and 15 mm from the back edge. Finish sketch.Extrude: Extrude the circle upward by 10 mm.
 
- ### STEP-4: Extrude Rectangle in XZ Plane
-   1.	Select Extrude.
-   2.	Select the Rectangle sketch.
-   3.	Click again to place the value.
-   4.	Type in the value of 30mm. 
-   5.	Press ENTER to accept the value.
-
- ### STEP-5:  Start the sketch command
-   Select Sketch > Create Sketch.
- ### STEP-6: Select the Sketch Plane
-   Select the FRON SURFACE of rectangular block 
- ### STEP-7: Create a CIRCLE 
-   1.	Select Sketch >CIRCLE  > CENTER CIRCLE.
-   2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-   3.	Click once to begin placing the CIRCLE.
-   4.	Type the Tab button and enter the value DIA 100mm .
-   5.	Click again to place the circle.
-   6.	Click Finish Sketch after completing.
-
- ### STEP-8:  Extrude CIRCLE 
-   1.	Select Extrude.
-   2.	Select the Rectangle sketch.
-   3.	Click again to place the value.
-   4.	Type in the value of 20mm. 
-   5.	Press ENTER to accept the value.
-
- ### STEP-9: Start the sketch command
-   Select Sketch > Create Sketch.
-   
- ### STEP-10: Select the Sketch Plane
-   Select the TOP SURFACE OF RECTANGLE.
-   
- ### STEP-11: Create a line
-	1.Select Line command.
-	2. Draw the projections in the diagram 
-	3. Click Finish Sketch.
-	4. extrude the sketch.
+### STEP-6: Click finish sketch.
 
 ## INPUT
-![image](https://user-images.githubusercontent.com/113594316/198495472-9a69edb1-f0c6-470c-b9ae-fe282fa6a678.png)
+<img width="775" height="642" alt="image" src="https://github.com/user-attachments/assets/cc6c6440-170e-42f9-b9b7-707040ce7bed" />
+
 
 ## OUTPUT
+<img width="1013" height="713" alt="Screenshot 2026-10-18 114311" src="https://github.com/user-attachments/assets/c59159ce-a1bb-4afa-818f-612d44acabbb" />
+
 
 ## RESULT: 
  Thus, the 3D model is created from given isometric drawing.
