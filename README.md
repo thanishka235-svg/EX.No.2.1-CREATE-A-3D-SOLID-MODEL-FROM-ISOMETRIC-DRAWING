@@ -45,9 +45,10 @@ Extrude: Extrude the shape upward by 10 mm. (If adding the 45 degree angle cut s
 ### STEP-6: Click finish sketch.
 <img width="535" height="253" alt="Screenshot 2026-10-11 174839" src="https://github.com/user-attachments/assets/3efc768d-b7a2-40ef-bd2e-ef8269e788c9" />
 
+
+
 <img width="440" height="502" alt="Screenshot 2026-10-11 175042" src="https://github.com/user-attachments/assets/68aabe30-e97a-4e25-9310-16e4195ac185" />
 
-<img width="415" height="452" alt="Screenshot 2026-10-11 175059" src="https://github.com/user-attachments/assets/25a85a21-ce2d-4914-a505-722969e71577" />
 
 
 
