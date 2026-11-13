@@ -30,6 +30,8 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 Create Sketch: Create a sketch on the top surface of the main block.
 Draw Profile: Draw a trapezoidal/rectangular profile centered on top, with a length of 30 mm across.
 Extrude: Extrude the shape upward by 10 mm. (If adding the 45 degree angle cut sides, use the Chamber or Cut tool accordingly based on the drawing dimensions).
+
+
 <img width="461" height="521" alt="Screenshot 2026-10-11 174747" src="https://github.com/user-attachments/assets/54da7903-2956-417f-a4c0-d28fa71b855b" />
 
  ### STEP-4: Left Top Small Button/Block
